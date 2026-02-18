@@ -1,4 +1,9 @@
 # securite-mobile-lab3x
-<img width="665" height="949" alt="1" src="https://github.com/user-attachments/assets/5610bb5c-05af-427d-b5a5-a09bc2c38bbf" />
-<img width="665" height="949" alt="2" src="https://github.com/user-attachments/assets/29a17ae4-0901-411d-91e2-1aa77c9ff0ad" />
-<img width="665" height="949" alt="3" src="https://github.com/user-attachments/assets/4c6988c1-fdb3-4c07-a16a-37c42527be9f" />
+<img width="665" height="949" alt="image" src="https://github.com/user-attachments/assets/d496f62c-9ff5-4d0f-806f-2dcf6fa126a7" />
+
+<img width="665" height="949" alt="image" src="https://github.com/user-attachments/assets/44041192-e8f6-4c3a-93b2-d078c0381e79" />
+verification du lemail
+<img width="665" height="949" alt="image" src="https://github.com/user-attachments/assets/dbad92a3-a8bf-431b-93b4-9052c5172693" />
+<img width="665" height="949" alt="image" src="https://github.com/user-attachments/assets/4ee45065-9215-4864-8527-8b43ad969ef9" />
+
+
